@@ -1,0 +1,17 @@
+[
+  [{"poids":"250g"},{"poids":{"named":true,"options":{"250g":"250g","1,2kg":"1,2kg"}}},"250g"],
+  [{"poids":"1,2kg"},{"poids":{"named":true,"options":{"250g":"250g","1,2kg":"1,2kg"}}},"1,2kg"],
+  [{"pa_format":"1-5-kg"},{"pa_format":{"named":false,"options":{"1-5-kg":"1,5 kg","250-g":"250 g"}}},"1,5 kg"],
+  [{"poids":"0,5"},{"poids":{"named":true,"options":{"0,5":"0,5"}}},"0,5"],
+  [{"taille":"42"},{"taille":{"named":false,"options":{"42":"42","44":"44"}}},null],
+  [{"poids":"500g","couleur":"rouge"},{"poids":{"named":true,"options":{"500g":"500g"}},"couleur":{"named":false,"options":{"rouge":"Rouge","bleu":"Bleu"}}},"500g"],
+  [{"poids":"","couleur":"rouge"},{"poids":{"named":true,"options":{"500g":"500g"}},"couleur":{"named":false,"options":{"rouge":"Rouge"}}},null],
+  [{"poids":"500g","format":"1 kg"},{"poids":{"named":true,"options":{"500g":"500g"}},"format":{"named":false,"options":{"1 kg":"1 kg"}}},null],
+  [{"poids":"2 x 250 g"},{"poids":{"named":true,"options":{"2 x 250 g":"2 x 250 g"}}},null],
+  [{"poids":"500g"},{"poids":{"named":true,"options":{"250g":"250g"}}},null],
+  [{"format":"2"},{"format":{"named":false,"options":{"2":"2","500g":"500g"}}},null],
+  [{"pa_poids":"250-g"},{"pa_poids":{"named":true,"options":{"250-g":"250 grammes"}}},"250 grammes"],
+  [{"poids":"0 kg"},{"poids":{"named":true,"options":{"0 kg":"0 kg"}}},null],
+  [{"poids":"3-4 kg"},{"poids":{"named":true,"options":{"3-4 kg":"3-4 kg"}}},null],
+  [{},{},null]
+]

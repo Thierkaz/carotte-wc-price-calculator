@@ -55,10 +55,10 @@ jobs:
         with:
           files: dist/*.zip
           body: |
-            Première version de Carotte WC Price Calculator.
+            Carotte WC Price Calculator ${{ github.ref_name }}.
 
-            Calcul automatique du prix normal des produits simples à partir du prix au kg et du conditionnement Carotte, avec conversion kg/g et vérification à l'enregistrement. Les produits variables sont exclus.
+            Calcul automatique du prix normal des produits simples et des variations au poids, avec conversion kg/g et vérification à l'enregistrement. Attributs de poids locaux et globaux pris en charge.
 
-            Installation : télécharger carotte-wc-price-calculator-0.1.0.zip dans les assets ci-dessous, puis utiliser Extensions > Ajouter une extension > Téléverser une extension dans WordPress.
+            Installation : télécharger le ZIP carotte-wc-price-calculator correspondant à cette version dans les assets ci-dessous, puis utiliser Extensions > Ajouter une extension > Téléverser une extension dans WordPress.
 
             Prérequis : WordPress 6.5+, PHP 8.1+, WooCommerce et les champs du thème Carotte.

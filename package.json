@@ -1,6 +1,6 @@
 {
   "name": "carotte-wc-price-calculator",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
     "test": "node --test tests/*.test.cjs",
@@ -9,6 +9,7 @@
     "build": "bash scripts/build-zip.sh"
   },
   "devDependencies": {
+    "jquery": "3.7.1",
     "jsdom": "26.1.0"
   }
 }
